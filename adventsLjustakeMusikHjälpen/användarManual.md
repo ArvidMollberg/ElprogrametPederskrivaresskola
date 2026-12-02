@@ -14,3 +14,7 @@ Kontrollen:
     Vänster ner: ändra läge
     Höger upp: öka hastigheten
     Höger ner: sänk hastigheten
+
+
+Om ljustaken ändå inte funkar så kan det vara pga en intärn säckring 
+Tech support: 072-443 19 63
