@@ -17,5 +17,5 @@ Kontrollen:
     Höger ner: sänk hastigheten
 
 
-Om ljustaken ändå inte funkar så kan det vara pga en intärn säckring 
+Om ljustaken ändå inte funkar så kan det vara pga en intärn säckring som går att byta.
 Tech support: 072-443 19 63
