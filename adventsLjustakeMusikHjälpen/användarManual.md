@@ -1,34 +1,17 @@
-wiring:
-connect controller device to input. device is defined by its 4 small buttons. size of palm jet black, 3d printed structure. and an ethernet port on the bottem.
-connect the lamp to the output port, lamp is defined by 7 lamps, and an ethernet port, white.
-Swedish EU wall outlet power plug for a 50hz, 230rms, 325vp.
+Wiring: connect the handheld controller to the input port. The device is defined by its 4 small buttons: palm-sized, jet black, a 3D-printed structure, with an ethernet port on the bottom. Connect the lamp to the output port. The lamp is defined by its 7 lamps and an ethernet port, and is white. Swedish EU wall outlet power plug for 50 Hz, 230 V RMS, 325 V peak.
 
-Ethernet ports will most likely destroy any device which is connected. do not attempt to plug into any other than the provided device. ethernet port outputs 24v which is above all ethernet port ratings and not any standard. it does not obey any com protocol and only is a power line. do not attempt to use in any other way than desribed by manual.
+Warning: ethernet ports will most likely destroy any foreign device which is connected. Do not attempt to connect anything other than the provided devices. The ethernet port outputs 24 V, which exceeds all ethernet port ratings and conforms to no standard. It does not obey any communication protocol and is solely a power line. Do not attempt to utilise it in any manner other than described by this manual.
 
-machine has a UI on the electronics box that comes with controller and lamp. UI describes the x amount of cycles between a step in operation when running.
-when paused machine defaults to editing mode of program.
-device supports only up to 16 insturctions in user runtime defined operation due to hardware limitations of logical modules ram hirarchy.
-the letter I is arranged 7 of them in a row, theese are the editing UI resprentation of the lights induvidual lamps. use button 1 and 4 to navigate between the lamps.
-use button 2 and 3 to make lamps turn on and off. During the operation of modifying memory UI interaction of editing buttons are locked down.
-please avoid following: trying to turn off bits when they are already off this causes a bit shift which may be unwanted. avoid trying to turn off lamps when there are no lamps on at all. this will cause lamps to go into negative and may have unwanted behaviour during editing while execution is the same.
-at the top of the editing UI user should be seeing a text saying "step:" describing which step of cycle user is on this is used to edit but also reflects the starting step when intialized due to editing step and cycle step is one in the same.
-Hardware limitations keep machien from being able to remember user defiend executions between power cycles. 
+The machine has a UI on the electronics box (the enclosure) that accompanies the handheld controller and lamp. The UI indicates the number of cycles between steps in operation while running. When paused, the machine defaults to program-editing mode. The device supports only up to 16 instructions in a user-defined runtime operation, owing to hardware limitations of the logic module's RAM hierarchy. The letters "I", 7 arranged in a row, are the editing UI representation of the lamp's individual lamps. Use controller unit buttons 1 and 4 to navigate between the lamps, and buttons 2 and 3 to switch them on and off. While memory is being modified, the editing buttons are locked. Please avoid the following: attempting to turn off bits which are already off, as this causes a bit shift which may be undesirable; and attempting to turn off lamps when none are on, as this will cause the value to go negative and may produce unwanted behaviour during editing, while execution remains the same. At the top of the editing UI, the user should see the text "Step:", describing which step of the cycle the user is on. This is used for editing, but also reflects the starting step upon initialisation, as the editing step and cycle step are one and the same. Hardware limitations prevent the machine from retaining user-defined executions between power cycles.
 
-control mappings for controller both editing and operation controls
-left up: pause/run
-left bottem: change modes(user must choose correct mode to be able to edit defined by a blink from lcd screen.)
-right up: increase speed/step forward in editing
-right down: lower speed
+Handheld controller mappings, for both editing and operation:
 
-controller unit box window can be opened to access the editing panel.
-fuses currently installed by default are 800ma rated for 350v slow triggers.
-machine could pull above 1500ma due to capacitor array inside driver board charge but continous current above 800ma should be inspected by an authourity of proper ability to search for failures in a safe and controlled mannor.
-if glass fuse has not tripped but machine refuses to turn on when plugged in. check the internal breakers if they have tripped advice is to look for a reason why. as machine should not be able to trigger breaks in any way during normal operation.
+Left upper: pause/run
+Left lower: change modes (the user must select the correct mode to be able to edit, signified by a blink of the LCD screen)
+Right upper: increase speed / step forward in editing
+Right lower: decrease speed
 
-controller unit does contain 230v ac inside. do not open up box, without proper clearence.
-during any operation designers are not responsble for any failure which are defined by designer as improper use.
+The electronics box window can be opened to access the editing panel. A plastic guard shields the user from 230 V, leaving only the interactive buttons exposed. The fuses installed by default are 800 mA, rated for 350 V, slow-blow. The machine may draw above 1500 mA while the driver board's capacitor array charges, but continuous current above 800 mA should be inspected by an authority with the proper ability to search for failures in a safe and controlled manner. If the glass fuse has not tripped but the machine refuses to turn on when plugged in, check whether the internal breakers have tripped. It is advised to ascertain the cause, as the machine should not be able to trip breakers in any way during normal operation.
 
-manual is subject to change at anytime writers see fitt.
-
-Om ljustaken ändå inte funkar så kan det vara pga en intärn säckring som går att byta.
+Danger: the electronics box contains 230 V AC. Do not open the box without proper clearance. The designers are not responsible for any failure arising from what they define as improper use.
 Tech support: 072-443 19 63
