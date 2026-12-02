@@ -12,11 +12,8 @@ Kontrollen:
   Knappar:
   
     Vänster upp: pausa
-    
     Vänster ner: ändra läge
-    
     Höger upp: öka hastigheten
-    
     Höger ner: sänk hastigheten
 
 
